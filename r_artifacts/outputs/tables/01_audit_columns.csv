@@ -1,0 +1,13 @@
+column,type,missing,unique,missing_pct
+incident_id,character,0,3242720,0
+datetime,POSIXct,0,3157361,0
+call_type,character,0,129,0
+severity,integer,0,9,0
+dispatch_valid,character,0,2,0
+dispatch_sec,numeric,0,15706,0
+onscene,character,189128,2975101,5.83
+response_valid,character,0,2,0
+response_sec,numeric,189939,17320,5.86
+borough,character,0,6,0
+dispatch_area,character,0,34,0
+zipcode,character,33112,238,1.02

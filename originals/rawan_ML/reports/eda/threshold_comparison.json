@@ -1,0 +1,23 @@
+{
+  "600": {
+    "valid_records": 3052780,
+    "excluded_invalid": 189940,
+    "delayed": 1372213,
+    "not_delayed": 1680567,
+    "delayed_pct": 44.9496
+  },
+  "900": {
+    "valid_records": 3052780,
+    "excluded_invalid": 189940,
+    "delayed": 755417,
+    "not_delayed": 2297363,
+    "delayed_pct": 24.7452
+  },
+  "1200": {
+    "valid_records": 3052780,
+    "excluded_invalid": 189940,
+    "delayed": 493435,
+    "not_delayed": 2559345,
+    "delayed_pct": 16.1635
+  }
+}

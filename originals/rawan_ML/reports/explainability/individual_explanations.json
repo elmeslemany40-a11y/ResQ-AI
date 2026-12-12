@@ -1,0 +1,207 @@
+[
+  {
+    "sample_index": 1,
+    "actual": 0,
+    "predicted": 0,
+    "probability": 0.23836522230592075,
+    "bias": 0.4278634259178038,
+    "top_contributions": [
+      {
+        "feature": "INITIAL_SEVERITY_LEVEL_CODE",
+        "contribution": -0.762675180593592
+      },
+      {
+        "feature": "DISPATCH_RESPONSE_SECONDS_QY",
+        "contribution": -0.7169662449153161
+      },
+      {
+        "feature": "COMMUNITYSCHOOLDISTRICT",
+        "contribution": -0.25105924380517186
+      },
+      {
+        "feature": "CITYCOUNCILDISTRICT",
+        "contribution": 0.07811254853425512
+      },
+      {
+        "feature": "INCIDENT_DISPATCH_AREA_M7",
+        "contribution": 0.043366214069789945
+      },
+      {
+        "feature": "INCIDENT_DISPATCH_AREA_B1",
+        "contribution": 0.02743986893002042
+      },
+      {
+        "feature": "COMMUNITYDISTRICT",
+        "contribution": 0.02545552313751612
+      },
+      {
+        "feature": "POLICEPRECINCT",
+        "contribution": 0.02275497300322087
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "actual": 0,
+    "predicted": 0,
+    "probability": 0.27907048115354705,
+    "bias": 0.4278634259178038,
+    "top_contributions": [
+      {
+        "feature": "DISPATCH_RESPONSE_SECONDS_QY",
+        "contribution": -0.9149258742791729
+      },
+      {
+        "feature": "INITIAL_SEVERITY_LEVEL_CODE",
+        "contribution": -0.5566442455613518
+      },
+      {
+        "feature": "INITIAL_CALL_TYPE_ALTMEN",
+        "contribution": 0.14577752183928866
+      },
+      {
+        "feature": "CONGRESSIONALDISTRICT",
+        "contribution": -0.07890659498882334
+      },
+      {
+        "feature": "CITYCOUNCILDISTRICT",
+        "contribution": 0.06603674002885583
+      },
+      {
+        "feature": "COMMUNITYSCHOOLDISTRICT",
+        "contribution": -0.05660979710618307
+      },
+      {
+        "feature": "POLICEPRECINCT",
+        "contribution": 0.04297835212626452
+      },
+      {
+        "feature": "COMMUNITYDISTRICT",
+        "contribution": -0.0321905647082146
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "actual": 0,
+    "predicted": 0,
+    "probability": 0.00012604615049206382,
+    "bias": 0.4278634259178038,
+    "top_contributions": [
+      {
+        "feature": "DISPATCH_RESPONSE_SECONDS_QY",
+        "contribution": -9.418865760444485
+      },
+      {
+        "feature": "CONGRESSIONALDISTRICT",
+        "contribution": 0.025554841086309295
+      },
+      {
+        "feature": "POLICEPRECINCT",
+        "contribution": 0.02151291097861427
+      },
+      {
+        "feature": "INCIDENT_DISPATCH_AREA_B5",
+        "contribution": -0.013735700361812637
+      },
+      {
+        "feature": "COMMUNITYSCHOOLDISTRICT",
+        "contribution": -0.013580878646781867
+      },
+      {
+        "feature": "COMMUNITYDISTRICT",
+        "contribution": -0.012161563089324538
+      },
+      {
+        "feature": "INCIDENT_DISPATCH_AREA_K4",
+        "contribution": -0.010592061871580375
+      },
+      {
+        "feature": "INITIAL_SEVERITY_LEVEL_CODE",
+        "contribution": 0.007643860875902931
+      }
+    ]
+  },
+  {
+    "sample_index": 0,
+    "actual": 1,
+    "predicted": 1,
+    "probability": 0.5188886770288375,
+    "bias": 0.4278634259178038,
+    "top_contributions": [
+      {
+        "feature": "DISPATCH_RESPONSE_SECONDS_QY",
+        "contribution": -0.7050906059523113
+      },
+      {
+        "feature": "INITIAL_SEVERITY_LEVEL_CODE",
+        "contribution": 0.4338348365331164
+      },
+      {
+        "feature": "INCIDENT_DISPATCH_AREA_K2",
+        "contribution": -0.13383474274200954
+      },
+      {
+        "feature": "COMMUNITYDISTRICT",
+        "contribution": -0.09193005104315587
+      },
+      {
+        "feature": "CONGRESSIONALDISTRICT",
+        "contribution": 0.09183737309222718
+      },
+      {
+        "feature": "COMMUNITYSCHOOLDISTRICT",
+        "contribution": 0.05382538398671114
+      },
+      {
+        "feature": "INCIDENT_DISPATCH_AREA_K4",
+        "contribution": -0.03349733082387849
+      },
+      {
+        "feature": "CITYCOUNCILDISTRICT",
+        "contribution": 0.02477275531854386
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "actual": 1,
+    "predicted": 1,
+    "probability": 0.7199257340319546,
+    "bias": 0.4278634259178038,
+    "top_contributions": [
+      {
+        "feature": "INITIAL_SEVERITY_LEVEL_CODE",
+        "contribution": 0.8814544662734934
+      },
+      {
+        "feature": "DISPATCH_RESPONSE_SECONDS_QY",
+        "contribution": -0.28546526251511395
+      },
+      {
+        "feature": "COMMUNITYSCHOOLDISTRICT",
+        "contribution": 0.23998563088932184
+      },
+      {
+        "feature": "CITYCOUNCILDISTRICT",
+        "contribution": -0.17599581483513346
+      },
+      {
+        "feature": "INCIDENT_DISPATCH_AREA_Q5",
+        "contribution": -0.14689931590988206
+      },
+      {
+        "feature": "INITIAL_CALL_TYPE_EDPC",
+        "contribution": 0.12485677417390885
+      },
+      {
+        "feature": "POLICEPRECINCT",
+        "contribution": -0.1120404391954125
+      },
+      {
+        "feature": "CONGRESSIONALDISTRICT",
+        "contribution": -0.10511135033997412
+      }
+    ]
+  }
+]

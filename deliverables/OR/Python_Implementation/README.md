@@ -1,0 +1,2 @@
+# Reproduce OR experiments
+From this folder, install pandas, numpy, scipy and scikit-learn (versions in app requirements). Run `python scripts/03_optimize.py`. The bundled aggregated shift series and strict day-ahead forecasts are the exact inputs, and output tables appear in outputs/. Raw data are not needed to reproduce the solver results. All five methods use the same daily budget and cell/shift constraints. A separate single-shift integrated replay is available through the app V8 API and tests.

@@ -1,0 +1,37 @@
+{
+  "dataset_file": "ems_2024_2025.csv",
+  "file_size_bytes": 933976877,
+  "file_size_mb": 890.71,
+  "encoding": "UTF-8",
+  "format": "CSV (quoted fields)",
+  "rows": 3242720,
+  "columns": 31,
+  "python_version": "3.15.2",
+  "pandas_available": false,
+  "pandas_failure_reason": "Windows Application Control policy blocks compiled DLL (pandas._libs.tslibs.conversion)",
+  "numpy_version": "2.5.5",
+  "sklearn_version": "1.9.1",
+  "matplotlib_version": "3.11.2",
+  "column_names": [
+    "INCIDENT_ID", "INCIDENT_DATETIME", "INITIAL_CALL_TYPE", "INITIAL_SEVERITY_LEVEL_CODE",
+    "FINAL_CALL_TYPE", "FINAL_SEVERITY_LEVEL_CODE", "FIRST_ASSIGNMENT_DATETIME",
+    "VALID_DISPATCH_RSPNS_TIME_INDC", "DISPATCH_RESPONSE_SECONDS_QY", "FIRST_ACTIVATION_DATETIME",
+    "FIRST_ON_SCENE_DATETIME", "VALID_INCIDENT_RSPNS_TIME_INDC", "INCIDENT_RESPONSE_SECONDS_QY",
+    "INCIDENT_TRAVEL_TM_SECONDS_QY", "FIRST_TO_HOSP_DATETIME", "FIRST_HOSP_ARRIVAL_DATETIME",
+    "INCIDENT_CLOSE_DATETIME", "HELD_INDICATOR", "INCIDENT_DISPOSITION_CODE", "BOROUGH",
+    "INCIDENT_DISPATCH_AREA", "ZIPCODE", "POLICEPRECINCT", "CITYCOUNCILDISTRICT",
+    "COMMUNITYDISTRICT", "COMMUNITYSCHOOLDISTRICT", "CONGRESSIONALDISTRICT", "REOPEN_INDICATOR",
+    "SPECIAL_EVENT_INDICATOR", "STANDBY_INDICATOR", "TRANSFER_INDICATOR"
+  ],
+  "target_candidate": "INCIDENT_RESPONSE_SECONDS_QY",
+  "target_validity_column": "VALID_INCIDENT_RSPNS_TIME_INDC",
+  "dispatch_response_column": "DISPATCH_RESPONSE_SECONDS_QY",
+  "travel_time_column": "INCIDENT_TRAVEL_TM_SECONDS_QY",
+  "date_format": "MM/DD/YYYY HH:MM:SS AM/PM",
+  "notes": [
+    "Numbers may contain thousands separators (commas).",
+    "Missing values are empty strings.",
+    "VALID_*_INDC flags indicate measurement validity.",
+    "pandas unavailable; stdlib csv used for inspection."
+  ]
+}

@@ -1,0 +1,817 @@
+[
+  {
+    "feature": "DISPATCH_RESPONSE_SECONDS_QY",
+    "gain": 2311036.8945112424,
+    "split": 10547
+  },
+  {
+    "feature": "INITIAL_SEVERITY_LEVEL_CODE",
+    "gain": 762686.9017812114,
+    "split": 1892
+  },
+  {
+    "feature": "COMMUNITYDISTRICT",
+    "gain": 65756.9979717175,
+    "split": 3018
+  },
+  {
+    "feature": "CITYCOUNCILDISTRICT",
+    "gain": 54438.153329412366,
+    "split": 3579
+  },
+  {
+    "feature": "POLICEPRECINCT",
+    "gain": 50895.385915985404,
+    "split": 3479
+  },
+  {
+    "feature": "CONGRESSIONALDISTRICT",
+    "gain": 38547.64668506766,
+    "split": 2234
+  },
+  {
+    "feature": "COMMUNITYSCHOOLDISTRICT",
+    "gain": 33398.14329316518,
+    "split": 2398
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_K4",
+    "gain": 21413.534759984217,
+    "split": 462
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_K2",
+    "gain": 13545.59047973156,
+    "split": 304
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_Q1",
+    "gain": 10166.769902473208,
+    "split": 312
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_K6",
+    "gain": 6292.657513261193,
+    "split": 193
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_CARD",
+    "gain": 5683.200192351783,
+    "split": 215
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_Q3",
+    "gain": 4779.122875571251,
+    "split": 198
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_M2",
+    "gain": 4761.5678144477,
+    "split": 281
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_M7",
+    "gain": 4727.541886096853,
+    "split": 212
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_B2",
+    "gain": 4484.270423588823,
+    "split": 215
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_STAB",
+    "gain": 4011.471095533805,
+    "split": 172
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_CARDBR",
+    "gain": 3233.0760130285025,
+    "split": 167
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ALTMEN",
+    "gain": 2698.469529101441,
+    "split": 156
+  },
+  {
+    "feature": "BOROUGH_QUEENS",
+    "gain": 2683.06645737328,
+    "split": 110
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_M8",
+    "gain": 2308.83404292905,
+    "split": 109
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_SHOT",
+    "gain": 2285.197159767151,
+    "split": 108
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_MVAINJ",
+    "gain": 2085.1055945642047,
+    "split": 234
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_Q5",
+    "gain": 1863.88576734066,
+    "split": 117
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_PD13C",
+    "gain": 1846.4459272623062,
+    "split": 107
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_Q2",
+    "gain": 1844.886011838913,
+    "split": 131
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_DIFFBR",
+    "gain": 1795.5693718194962,
+    "split": 184
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_DRUG",
+    "gain": 1738.5656876631488,
+    "split": 221
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_INJURY",
+    "gain": 1685.2441206199614,
+    "split": 200
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_Q6",
+    "gain": 1614.3778882032846,
+    "split": 120
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ABDPN",
+    "gain": 1507.505460988639,
+    "split": 155
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_PEDSTR",
+    "gain": 1451.424948049187,
+    "split": 124
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_RESPIR",
+    "gain": 1430.7985540628433,
+    "split": 158
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_K1",
+    "gain": 1381.599990368053,
+    "split": 87
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_EDPM",
+    "gain": 1307.9776163101196,
+    "split": 104
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_Q4",
+    "gain": 1295.1017186881124,
+    "split": 179
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_UNKNOW",
+    "gain": 1231.1771280765552,
+    "split": 228
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_PD13",
+    "gain": 1220.8249707230812,
+    "split": 85
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_M1",
+    "gain": 1177.0426947844812,
+    "split": 86
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_K3",
+    "gain": 1166.4560893774033,
+    "split": 117
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_MCI21",
+    "gain": 1153.4339294433594,
+    "split": 68
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_INJMAJ",
+    "gain": 1070.770407319069,
+    "split": 192
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_Q7",
+    "gain": 1069.3001720905304,
+    "split": 87
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_M5",
+    "gain": 1040.2076994234938,
+    "split": 113
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_EDP",
+    "gain": 1027.5946603527996,
+    "split": 174
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_OBLAB",
+    "gain": 1005.7324523925781,
+    "split": 60
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_UNC",
+    "gain": 967.957259297403,
+    "split": 186
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_B3",
+    "gain": 944.7093288898468,
+    "split": 116
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_INBLED",
+    "gain": 904.875011920929,
+    "split": 81
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_SICK",
+    "gain": 873.1382350195632,
+    "split": 157
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_K5",
+    "gain": 869.0425584316254,
+    "split": 76
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_TRAUMA",
+    "gain": 850.9643625020981,
+    "split": 96
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_K7",
+    "gain": 780.9880104064941,
+    "split": 86
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_B4",
+    "gain": 700.9775884151459,
+    "split": 79
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-TEXT",
+    "gain": 681.204594373703,
+    "split": 47
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_M3",
+    "gain": 661.6512923634142,
+    "split": 107
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_S1",
+    "gain": 633.7178931478411,
+    "split": 107
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_EDPC",
+    "gain": 630.6302473890921,
+    "split": 157
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_B1",
+    "gain": 614.5457849624527,
+    "split": 125
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_STATEP",
+    "gain": 575.4804699421658,
+    "split": 107
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_CVAC",
+    "gain": 562.9509596824646,
+    "split": 110
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_OTHER",
+    "gain": 554.9056324958801,
+    "split": 98
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_COLD",
+    "gain": 552.950572013855,
+    "split": 43
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_M9",
+    "gain": 539.3825070634484,
+    "split": 104
+  },
+  {
+    "feature": "BOROUGH_BROOKLYN",
+    "gain": 527.6923304518846,
+    "split": 42
+  },
+  {
+    "feature": "BOROUGH_MANHATTAN",
+    "gain": 453.47827029228216,
+    "split": 32
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_SICPED",
+    "gain": 452.0473293066025,
+    "split": 102
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_SEIZR",
+    "gain": 435.7882603406906,
+    "split": 87
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_M6",
+    "gain": 434.12794984372545,
+    "split": 110
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_STNDBY",
+    "gain": 399.8970115514369,
+    "split": 73
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ANAPH",
+    "gain": 395.7856183052063,
+    "split": 69
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_BURNHZ",
+    "gain": 394.74775779247284,
+    "split": 38
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_B5",
+    "gain": 380.86356115341187,
+    "split": 82
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ARREST",
+    "gain": 360.44781148433685,
+    "split": 55
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_S2",
+    "gain": 327.3096297979355,
+    "split": 55
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_INJMIN",
+    "gain": 302.52871982716965,
+    "split": 63
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ASTHMB",
+    "gain": 291.8120387792587,
+    "split": 61
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_OBMAJ",
+    "gain": 266.9108794927597,
+    "split": 53
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_SICMIN",
+    "gain": 251.73866081237793,
+    "split": 51
+  },
+  {
+    "feature": "BOROUGH_BRONX",
+    "gain": 240.64949883105209,
+    "split": 60
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_JUMPUP",
+    "gain": 213.2947598695755,
+    "split": 33
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_OBCOMP",
+    "gain": 210.2024405002594,
+    "split": 36
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_HEAT",
+    "gain": 185.65780913829803,
+    "split": 30
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_MEDRXN",
+    "gain": 159.75019931793213,
+    "split": 35
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_M4",
+    "gain": 150.09667038917542,
+    "split": 39
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_MCI77",
+    "gain": 146.48409509658813,
+    "split": 34
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_EDPE",
+    "gain": 137.62751067370777,
+    "split": 34
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_CVA",
+    "gain": 137.26307106018066,
+    "split": 30
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_GYNMAJ",
+    "gain": 124.1813395023346,
+    "split": 28
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_OBMIS",
+    "gain": 104.70057046413422,
+    "split": 28
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_HYPTN",
+    "gain": 90.8042197227478,
+    "split": 16
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_CHILDA",
+    "gain": 87.48586386442184,
+    "split": 24
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_DROWN",
+    "gain": 85.2585598230362,
+    "split": 24
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_S3",
+    "gain": 62.96358013153076,
+    "split": 8
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_SAFE",
+    "gain": 62.40577030181885,
+    "split": 12
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_INHALE",
+    "gain": 54.53399062156677,
+    "split": 12
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-EDP",
+    "gain": 51.68556010723114,
+    "split": 17
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_BURNMI",
+    "gain": 50.601958990097046,
+    "split": 12
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_DIFFFC",
+    "gain": 49.879289627075195,
+    "split": 11
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_GYNHEM",
+    "gain": 42.18769025802612,
+    "split": 10
+  },
+  {
+    "feature": "BOROUGH_RICHMOND / STATEN ISLAND",
+    "gain": 39.29625988006592,
+    "split": 7
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_CHOKE",
+    "gain": 37.124980211257935,
+    "split": 10
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_CW",
+    "gain": 26.98896026611328,
+    "split": 3
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_JUMPDN",
+    "gain": 26.04118013381958,
+    "split": 6
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_MVA",
+    "gain": 25.17866039276123,
+    "split": 7
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_OBOUT",
+    "gain": 22.737379550933838,
+    "split": 3
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ELECT",
+    "gain": 21.35583996772766,
+    "split": 4
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_SICKFC",
+    "gain": 20.417189836502075,
+    "split": 6
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ACTIVE",
+    "gain": 15.52529001235962,
+    "split": 3
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_BURNMA",
+    "gain": 14.27849006652832,
+    "split": 4
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-INJ",
+    "gain": 12.911359786987305,
+    "split": 7
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_CDBRFC",
+    "gain": 6.993139982223511,
+    "split": 2
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-UNKN",
+    "gain": 5.582540035247803,
+    "split": 3
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_AMPMIN",
+    "gain": 3.835099935531616,
+    "split": 1
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ANAPFC",
+    "gain": 2.1146399974823,
+    "split": 1
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_100A",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ABDPFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ACC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ADM",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ALTMFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_AMPMAJ",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ARREFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_ASTHFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_BBP",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_BURNHM",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_CARDFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_CVACFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_DOA",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_DRUGFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_EDPT",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_INBLFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_MCI22",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_MCI29",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_MCI76",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_MEDVAC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_PEDFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_PEDSTS",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_RESPFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_SICMFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_SPEVNT",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_STATFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_STNDBM",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-ABDP",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-ALTM",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-ARST",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-ASTH",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-CARD",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-CDBR",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-CVAC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-DFBR",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-MVAI",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-OBST",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-SHOT",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-SICK",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-STAB",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-STEP",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-TRMA",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_T-UNC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_TRAUMS",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_UNCFC",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INITIAL_CALL_TYPE_VENOM",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "BOROUGH_UNKNOWN",
+    "gain": 0.0,
+    "split": 0
+  },
+  {
+    "feature": "INCIDENT_DISPATCH_AREA_X1",
+    "gain": 0.0,
+    "split": 0
+  }
+]

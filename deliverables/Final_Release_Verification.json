@@ -1,0 +1,193 @@
+{
+  "http_asset_checks": {
+    "/": 200,
+    "/api/audit": 200,
+    "/api/diagnostics": 200,
+    "/api/health": 200,
+    "/api/models": 200,
+    "/api/network": 200,
+    "/api/options": 200,
+    "/api/r/results": 200,
+    "/app.js": 200,
+    "/assets/horus_logo.webp": 200,
+    "/assets/yrm_logo.png": 200,
+    "/competition.js": 200,
+    "/data.js": 200,
+    "/integration.js": 200,
+    "/intro.css": 200,
+    "/intro.js": 200,
+    "/network-data.js": 200,
+    "/network/ResQ_AI_Network_Final.pkt": 200,
+    "/network/STATUS.md": 200,
+    "/network/Topology_Presentation.png": 200,
+    "/network/evidence/01_vlans.png": 200,
+    "/network/evidence/02_trunks.png": 200,
+    "/network/evidence/03_interfaces.png": 200,
+    "/network/evidence/05_dhcp_bindings.png": 200,
+    "/network/evidence/06_pc1_dhcp.png": 200,
+    "/network/evidence/07_dhcp_pools.png": 200,
+    "/network/evidence/08_gateway.png": 200,
+    "/network/evidence/10_same_vlan.png": 200,
+    "/network/evidence/11_inter_vlan.png": 200,
+    "/network/evidence/13_dns_records.png": 200,
+    "/network/evidence/14_dns_resolution.png": 200,
+    "/network/evidence/18_portal_call.png": 200,
+    "/network/evidence/19_portal_hospital.png": 200,
+    "/network/evidence/20_portal_data.png": 200,
+    "/network/evidence/24_ftp_upload.png": 200,
+    "/network/evidence/25_ftp_download.png": 200,
+    "/network/evidence/26_ftp_denied.png": 200,
+    "/network/evidence/27_ftp_report.png": 200,
+    "/network/evidence/28_ftp_accounts.png": 200,
+    "/network/evidence/29_ftp_old_rejected.png": 200,
+    "/network/evidence/30_wireless_ap.png": 200,
+    "/network/evidence/31_wireless1_dhcp.png": 200,
+    "/network/evidence/32_wireless1_ping.png": 200,
+    "/network/evidence/33_wireless1_portal.png": 200,
+    "/network/evidence/34_wireless2_dhcp.png": 200,
+    "/network/evidence/35_wireless2_ping.png": 200,
+    "/network/evidence/35_wireless2_portal.png": 200,
+    "/network/evidence/36_printer_ip.png": 200,
+    "/network/evidence/38_printer_ping.png": 200,
+    "/network/evidence/39_acl_denied.png": 200,
+    "/network/evidence/40_acl_allowed.png": 200,
+    "/network/evidence/41_admin_portal.png": 200,
+    "/network/evidence/42_acl_rules.png": 200,
+    "/network/evidence/43_admin_dhcp.png": 200,
+    "/network/evidence/44_isp_ping.png": 200,
+    "/network/evidence/45_edge_interfaces.png": 200,
+    "/network/evidence/46_edge_routes.png": 200,
+    "/network/evidence/47_nat_translations.png": 200,
+    "/network/evidence/48_nat_statistics.png": 200,
+    "/network/evidence/49_simulation.png": 200,
+    "/network/evidence/50_topology.png": 200,
+    "/network/inspection.json": 200,
+    "/research/docs/Backend_Verification.json": 200,
+    "/research/docs/DEMO_AND_DISCUSSION.md": 200,
+    "/research/docs/Data_Science_Practice_Report.pdf": 200,
+    "/research/docs/Example_Computed_Scenario.json": 200,
+    "/research/docs/INTEGRATION.md": 200,
+    "/research/docs/Machine_Learning_Report.pdf": 200,
+    "/research/docs/Network_Validation_Report.pdf": 200,
+    "/research/docs/OR/01_Project_Proposal.pdf": 200,
+    "/research/docs/OR/02_Dataset_Documentation.pdf": 200,
+    "/research/docs/OR/03_Mathematical_Formulation.pdf": 200,
+    "/research/docs/OR/05_Experimental_Results.pdf": 200,
+    "/research/docs/OR/07_Final_OR_Report.pdf": 200,
+    "/research/docs/Presentations/01_Machine_Learning.pptx": 200,
+    "/research/docs/Presentations/02_Data_Science_Practice.pptx": 200,
+    "/research/docs/Presentations/03_Operations_Research.pptx": 200,
+    "/research/docs/Presentations/04_Competition_Final.pptx": 200,
+    "/research/docs/Presentations/05_Network.pptx": 200,
+    "/research/docs/R_Original_Report.html": 200,
+    "/research/docs/ResQ_Integrated_Project_Proposal.pdf": 200,
+    "/research/docs/ResQ_Integrated_Technical_Report.pdf": 200,
+    "/research/r/models/LSTM.keras": 200,
+    "/research/r/models/MLP.keras": 200,
+    "/research/r/tables/07_loss_history.csv": 200,
+    "/research/r/tables/07_metrics_overall.csv": 200,
+    "/research/r/team/test_forecasts_for_OR.csv": 200,
+    "/studio.css": 200,
+    "/studio.js": 200,
+    "/style.css": 200,
+    "/vendor/vue.global.js": 200
+  },
+  "javascript_syntax": "pass",
+  "backend_verification": {
+    "saved_weight_parity": {
+      "MLP": {
+        "rows": 1650,
+        "max_abs_error_calls": 3.614241867921919e-05,
+        "mean_abs_error_calls": 3.4432559328761823e-06
+      },
+      "LSTM": {
+        "rows": 1650,
+        "max_abs_error_calls": 3.8746181218130005e-05,
+        "mean_abs_error_calls": 5.806255587810765e-06
+      }
+    },
+    "scenario_tests": [
+      {
+        "time": "2025-12-31T10:00",
+        "fleet": 120,
+        "capacity": 10,
+        "surge": 0,
+        "status": "pass",
+        "coverage": 65.80227973812902,
+        "min_coverage": 64.96975332863185,
+        "weighted_min_coverage": 6.046434709453184
+      },
+      {
+        "time": "2025-12-31T10:00",
+        "fleet": 90,
+        "capacity": 10,
+        "surge": 0,
+        "status": "pass",
+        "coverage": 49.35170980359677,
+        "min_coverage": 48.37147767562547,
+        "weighted_min_coverage": 6.046434709453184
+      },
+      {
+        "time": "2025-09-13T00:00",
+        "fleet": 15,
+        "capacity": 5,
+        "surge": 80,
+        "status": "pass",
+        "coverage": 3.9355048284176686,
+        "min_coverage": 2.845542557151322,
+        "weighted_min_coverage": 2.845542557151322
+      },
+      {
+        "time": "2026-01-01T00:00",
+        "fleet": 160,
+        "capacity": 20,
+        "surge": 0,
+        "status": "pass",
+        "coverage": 100.0,
+        "min_coverage": 100.0,
+        "weighted_min_coverage": 100.0
+      },
+      {
+        "time": "2025-12-12T16:00",
+        "fleet": 90,
+        "capacity": 10,
+        "surge": 40,
+        "status": "pass",
+        "coverage": 35.27687018274436,
+        "min_coverage": 34.56805660808644,
+        "weighted_min_coverage": 4.358505901929465
+      }
+    ],
+    "invalid_requests": "3 rejected with HTTP 422",
+    "diagnostics": {
+      "checks": {
+        "LightGBM": {
+          "status": "pass",
+          "detail": "0.3314565937750066"
+        },
+        "Original LSTM weights": {
+          "status": "pass",
+          "detail": "5"
+        },
+        "Original MLP weights": {
+          "status": "pass",
+          "detail": "5"
+        },
+        "Balanced MILP solver": {
+          "status": "pass",
+          "detail": "[10, 10, 10, 10, 10]"
+        },
+        "MILP solver": {
+          "status": "pass",
+          "detail": "[10, 10, 10, 10, 10]"
+        }
+      },
+      "Rscript": "Not detected; portable inference available",
+      "network": "Team Packet Tracer tests documented; not a live network check"
+    }
+  },
+  "pkt_sha256": "e7b30814ceaeaeb09184dd22ae4b39fdc84d6155ff932066800d99bcbca14532",
+  "pkt_byte_match": true,
+  "browser": "Chromium navigation blocked by administrator policy; local acceptance required",
+  "raw_csv": "not bundled; original data required for full retraining"
+}

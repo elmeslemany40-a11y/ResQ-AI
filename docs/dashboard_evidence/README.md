@@ -1,0 +1,1 @@
+Team-supplied dashboard captures before the final UI wording cleanup. Numeric filenames correspond to sorted screenshot sequence in the submitted archive (zero-based). The EDA chart crop excludes interface chrome; data and labels are unchanged. No fresh browser capture is claimed.

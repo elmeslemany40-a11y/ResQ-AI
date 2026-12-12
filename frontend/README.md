@@ -1,0 +1,2 @@
+# ResQ AI command center
+Run the Python backend from the project root with START_WINDOWS.bat, then open http://127.0.0.1:8000. Do not use Live Server for the integrated workflow. The API provides model inference and the solver; saved experiments power the benchmark views. The Packet Tracer portal and native PKT are separate simulations. The research center links to the course deliverables. The UI is a historical decision-support prototype, not live dispatch.

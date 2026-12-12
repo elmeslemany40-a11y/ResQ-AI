@@ -1,0 +1,6 @@
+borough,date,shift,model,forecast_calls,capacity,p_over_capacity,lower_90,upper_90,risk_level
+BRONX,2026-01-01,Night,LSTM,217.7,262,0.0139,186,251,Low
+BROOKLYN,2026-01-01,Night,LSTM,249.1,306,0.0074,213,287,Low
+MANHATTAN,2026-01-01,Night,LSTM,217.8,264,0.0149,185,253,Low
+QUEENS,2026-01-01,Night,LSTM,185.3,226,0.0131,157,215,Low
+STATEN ISLAND,2026-01-01,Night,LSTM,40.6,44,0.2829,29,53,Medium

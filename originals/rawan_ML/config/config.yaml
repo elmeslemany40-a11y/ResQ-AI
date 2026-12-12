@@ -1,0 +1,26 @@
+# ResQ AI configuration
+seed: 42
+delay_threshold_seconds: 600
+target_column: INCIDENT_RESPONSE_SECONDS_QY
+validity_column: VALID_INCIDENT_RSPNS_TIME_INDC
+dataset_path: ems_2024_2025.csv
+
+split:
+  strategy: chronological  # 2024 earlier -> train, 2024 later -> val, 2025 -> test
+  train_year: 2024
+  test_year: 2025
+  val_fraction_of_2024: 0.5  # last 50% of 2024 (chronologically) -> validation
+  random_state: 42
+
+models:
+  - logistic_regression
+  - decision_tree
+  - random_forest
+  - gradient_boosting
+
+prediction_scenario: B  # A (initial call) or B (after dispatch)
+
+paths:
+  models_dir: models
+  reports_dir: reports
+  processed_dir: data/processed

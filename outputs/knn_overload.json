@@ -1,0 +1,18 @@
+{
+  "k": 31,
+  "threshold": 0.25,
+  "test_f1": 0.3333333333333333,
+  "test_confusion": [
+    [
+      1365,
+      122
+    ],
+    [
+      106,
+      57
+    ]
+  ],
+  "test_positive": 163,
+  "test_n": 1650,
+  "capacity": "1.15 \u00d7 training mean calls per borough-shift (simulated)"
+}

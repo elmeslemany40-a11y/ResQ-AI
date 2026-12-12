@@ -1,0 +1,151 @@
+scenario,method,borough,shift,demand,allocation,shortage
+Normal,Equal,BRONX,Evening,394.52837573385517,24,154.52837573385517
+Normal,Equal,BRONX,Morning,419.76908023483367,24,179.76908023483367
+Normal,Equal,BRONX,Night,227.23091976516633,24,0.0
+Normal,Equal,BROOKLYN,Evening,469.4481409001957,24,229.4481409001957
+Normal,Equal,BROOKLYN,Morning,484.9647749510763,24,244.96477495107632
+Normal,Equal,BROOKLYN,Night,265.6614481409002,24,25.661448140900177
+Normal,Equal,MANHATTAN,Evening,411.99608610567515,24,171.99608610567515
+Normal,Equal,MANHATTAN,Morning,426.01956947162427,24,186.01956947162427
+Normal,Equal,MANHATTAN,Night,229.3542074363992,24,0.0
+Normal,Equal,QUEENS,Evening,353.2563600782779,24,113.25636007827791
+Normal,Equal,QUEENS,Morning,360.8825831702544,24,120.8825831702544
+Normal,Equal,QUEENS,Night,196.34442270058707,24,0.0
+Normal,Equal,STATEN ISLAND,Evening,72.5518590998043,24,0.0
+Normal,Equal,STATEN ISLAND,Morning,79.4774951076321,24,0.0
+Normal,Equal,STATEN ISLAND,Night,38.1761252446184,24,0.0
+Normal,Proportional,BRONX,Evening,394.52837573385517,32,74.52837573385517
+Normal,Proportional,BRONX,Morning,419.76908023483367,34,79.76908023483367
+Normal,Proportional,BRONX,Night,227.23091976516633,18,47.230919765166334
+Normal,Proportional,BROOKLYN,Evening,469.4481409001957,38,89.44814090019571
+Normal,Proportional,BROOKLYN,Morning,484.9647749510763,39,94.96477495107632
+Normal,Proportional,BROOKLYN,Night,265.6614481409002,22,45.66144814090018
+Normal,Proportional,MANHATTAN,Evening,411.99608610567515,34,71.99608610567515
+Normal,Proportional,MANHATTAN,Morning,426.01956947162427,35,76.01956947162427
+Normal,Proportional,MANHATTAN,Night,229.3542074363992,19,39.35420743639921
+Normal,Proportional,QUEENS,Evening,353.2563600782779,29,63.25636007827791
+Normal,Proportional,QUEENS,Morning,360.8825831702544,29,70.8825831702544
+Normal,Proportional,QUEENS,Night,196.34442270058707,16,36.344422700587074
+Normal,Proportional,STATEN ISLAND,Evening,72.5518590998043,6,12.551859099804304
+Normal,Proportional,STATEN ISLAND,Morning,79.4774951076321,6,19.477495107632095
+Normal,Proportional,STATEN ISLAND,Night,38.1761252446184,3,8.176125244618397
+Normal,Greedy,BRONX,Evening,394.52837573385517,39,4.528375733855171
+Normal,Greedy,BRONX,Morning,419.76908023483367,42,0.0
+Normal,Greedy,BRONX,Night,227.23091976516633,22,7.230919765166334
+Normal,Greedy,BROOKLYN,Evening,469.4481409001957,46,9.44814090019571
+Normal,Greedy,BROOKLYN,Morning,484.9647749510763,37,114.96477495107632
+Normal,Greedy,BROOKLYN,Night,265.6614481409002,3,235.66144814090018
+Normal,Greedy,MANHATTAN,Evening,411.99608610567515,41,1.9960861056751469
+Normal,Greedy,MANHATTAN,Morning,426.01956947162427,42,6.019569471624266
+Normal,Greedy,MANHATTAN,Night,229.3542074363992,3,199.3542074363992
+Normal,Greedy,QUEENS,Evening,353.2563600782779,31,43.25636007827791
+Normal,Greedy,QUEENS,Morning,360.8825831702544,36,0.8825831702544065
+Normal,Greedy,QUEENS,Night,196.34442270058707,9,106.34442270058707
+Normal,Greedy,STATEN ISLAND,Evening,72.5518590998043,3,42.551859099804304
+Normal,Greedy,STATEN ISLAND,Morning,79.4774951076321,3,49.477495107632095
+Normal,Greedy,STATEN ISLAND,Night,38.1761252446184,3,8.176125244618397
+Normal,Standard MILP,BRONX,Evening,394.52837573385517,39,4.528375733855171
+Normal,Standard MILP,BRONX,Morning,419.76908023483367,41,9.769080234833666
+Normal,Standard MILP,BRONX,Night,227.23091976516633,22,7.230919765166334
+Normal,Standard MILP,BROOKLYN,Evening,469.4481409001957,46,9.44814090019571
+Normal,Standard MILP,BROOKLYN,Morning,484.9647749510763,31,174.96477495107632
+Normal,Standard MILP,BROOKLYN,Night,265.6614481409002,26,5.661448140900177
+Normal,Standard MILP,MANHATTAN,Evening,411.99608610567515,33,81.99608610567515
+Normal,Standard MILP,MANHATTAN,Morning,426.01956947162427,42,6.019569471624266
+Normal,Standard MILP,MANHATTAN,Night,229.3542074363992,22,9.354207436399207
+Normal,Standard MILP,QUEENS,Evening,353.2563600782779,35,3.2563600782779076
+Normal,Standard MILP,QUEENS,Morning,360.8825831702544,3,330.8825831702544
+Normal,Standard MILP,QUEENS,Night,196.34442270058707,3,166.34442270058707
+Normal,Standard MILP,STATEN ISLAND,Evening,72.5518590998043,7,2.551859099804304
+Normal,Standard MILP,STATEN ISLAND,Morning,79.4774951076321,7,9.477495107632095
+Normal,Standard MILP,STATEN ISLAND,Night,38.1761252446184,3,8.176125244618397
+Normal,MILP,BRONX,Evening,394.52837573385517,39,4.528375733855171
+Normal,MILP,BRONX,Morning,419.76908023483367,42,0.0
+Normal,MILP,BRONX,Night,227.23091976516633,22,7.230919765166334
+Normal,MILP,BROOKLYN,Evening,469.4481409001957,46,9.44814090019571
+Normal,MILP,BROOKLYN,Morning,484.9647749510763,37,114.96477495107632
+Normal,MILP,BROOKLYN,Night,265.6614481409002,3,235.66144814090018
+Normal,MILP,MANHATTAN,Evening,411.99608610567515,41,1.9960861056751469
+Normal,MILP,MANHATTAN,Morning,426.01956947162427,42,6.019569471624266
+Normal,MILP,MANHATTAN,Night,229.3542074363992,3,199.3542074363992
+Normal,MILP,QUEENS,Evening,353.2563600782779,31,43.25636007827791
+Normal,MILP,QUEENS,Morning,360.8825831702544,36,0.8825831702544065
+Normal,MILP,QUEENS,Night,196.34442270058707,9,106.34442270058707
+Normal,MILP,STATEN ISLAND,Evening,72.5518590998043,3,42.551859099804304
+Normal,MILP,STATEN ISLAND,Morning,79.4774951076321,3,49.477495107632095
+Normal,MILP,STATEN ISLAND,Night,38.1761252446184,3,8.176125244618397
+Peak stress (marginal P90),Equal,BRONX,Evening,437.0,24,197.0
+Peak stress (marginal P90),Equal,BRONX,Morning,482.0,24,242.0
+Peak stress (marginal P90),Equal,BRONX,Night,260.0,24,20.0
+Peak stress (marginal P90),Equal,BROOKLYN,Evening,519.0,24,279.0
+Peak stress (marginal P90),Equal,BROOKLYN,Morning,551.0,24,311.0
+Peak stress (marginal P90),Equal,BROOKLYN,Night,306.0,24,66.0
+Peak stress (marginal P90),Equal,MANHATTAN,Evening,466.0,24,226.0
+Peak stress (marginal P90),Equal,MANHATTAN,Morning,497.0,24,257.0
+Peak stress (marginal P90),Equal,MANHATTAN,Night,272.0,24,32.0
+Peak stress (marginal P90),Equal,QUEENS,Evening,394.0,24,154.0
+Peak stress (marginal P90),Equal,QUEENS,Morning,410.0,24,170.0
+Peak stress (marginal P90),Equal,QUEENS,Night,237.0,24,0.0
+Peak stress (marginal P90),Equal,STATEN ISLAND,Evening,85.0,24,0.0
+Peak stress (marginal P90),Equal,STATEN ISLAND,Morning,96.0,24,0.0
+Peak stress (marginal P90),Equal,STATEN ISLAND,Night,47.0,24,0.0
+Peak stress (marginal P90),Proportional,BRONX,Evening,437.0,31,127.0
+Peak stress (marginal P90),Proportional,BRONX,Morning,482.0,34,142.0
+Peak stress (marginal P90),Proportional,BRONX,Night,260.0,19,70.0
+Peak stress (marginal P90),Proportional,BROOKLYN,Evening,519.0,37,149.0
+Peak stress (marginal P90),Proportional,BROOKLYN,Morning,551.0,39,161.0
+Peak stress (marginal P90),Proportional,BROOKLYN,Night,306.0,22,86.0
+Peak stress (marginal P90),Proportional,MANHATTAN,Evening,466.0,33,136.0
+Peak stress (marginal P90),Proportional,MANHATTAN,Morning,497.0,36,137.0
+Peak stress (marginal P90),Proportional,MANHATTAN,Night,272.0,19,82.0
+Peak stress (marginal P90),Proportional,QUEENS,Evening,394.0,28,114.0
+Peak stress (marginal P90),Proportional,QUEENS,Morning,410.0,29,120.0
+Peak stress (marginal P90),Proportional,QUEENS,Night,237.0,17,67.0
+Peak stress (marginal P90),Proportional,STATEN ISLAND,Evening,85.0,6,25.0
+Peak stress (marginal P90),Proportional,STATEN ISLAND,Morning,96.0,7,26.0
+Peak stress (marginal P90),Proportional,STATEN ISLAND,Night,47.0,3,17.0
+Peak stress (marginal P90),Greedy,BRONX,Evening,437.0,43,7.0
+Peak stress (marginal P90),Greedy,BRONX,Morning,482.0,48,2.0
+Peak stress (marginal P90),Greedy,BRONX,Night,260.0,26,0.0
+Peak stress (marginal P90),Greedy,BROOKLYN,Evening,519.0,51,9.0
+Peak stress (marginal P90),Greedy,BROOKLYN,Morning,551.0,19,361.0
+Peak stress (marginal P90),Greedy,BROOKLYN,Night,306.0,3,276.0
+Peak stress (marginal P90),Greedy,MANHATTAN,Evening,466.0,46,6.0
+Peak stress (marginal P90),Greedy,MANHATTAN,Morning,497.0,49,7.0
+Peak stress (marginal P90),Greedy,MANHATTAN,Night,272.0,3,242.0
+Peak stress (marginal P90),Greedy,QUEENS,Evening,394.0,17,224.0
+Peak stress (marginal P90),Greedy,QUEENS,Morning,410.0,41,0.0
+Peak stress (marginal P90),Greedy,QUEENS,Night,237.0,5,187.0
+Peak stress (marginal P90),Greedy,STATEN ISLAND,Evening,85.0,3,55.0
+Peak stress (marginal P90),Greedy,STATEN ISLAND,Morning,96.0,3,66.0
+Peak stress (marginal P90),Greedy,STATEN ISLAND,Night,47.0,3,17.0
+Peak stress (marginal P90),Standard MILP,BRONX,Evening,437.0,43,7.0
+Peak stress (marginal P90),Standard MILP,BRONX,Morning,482.0,48,2.0
+Peak stress (marginal P90),Standard MILP,BRONX,Night,260.0,26,0.0
+Peak stress (marginal P90),Standard MILP,BROOKLYN,Evening,519.0,51,9.0
+Peak stress (marginal P90),Standard MILP,BROOKLYN,Morning,551.0,3,521.0
+Peak stress (marginal P90),Standard MILP,BROOKLYN,Night,306.0,30,6.0
+Peak stress (marginal P90),Standard MILP,MANHATTAN,Evening,466.0,18,286.0
+Peak stress (marginal P90),Standard MILP,MANHATTAN,Morning,497.0,49,7.0
+Peak stress (marginal P90),Standard MILP,MANHATTAN,Night,272.0,27,2.0
+Peak stress (marginal P90),Standard MILP,QUEENS,Evening,394.0,39,4.0
+Peak stress (marginal P90),Standard MILP,QUEENS,Morning,410.0,3,380.0
+Peak stress (marginal P90),Standard MILP,QUEENS,Night,237.0,3,207.0
+Peak stress (marginal P90),Standard MILP,STATEN ISLAND,Evening,85.0,8,5.0
+Peak stress (marginal P90),Standard MILP,STATEN ISLAND,Morning,96.0,9,6.0
+Peak stress (marginal P90),Standard MILP,STATEN ISLAND,Night,47.0,3,17.0
+Peak stress (marginal P90),MILP,BRONX,Evening,437.0,43,7.0
+Peak stress (marginal P90),MILP,BRONX,Morning,482.0,48,2.0
+Peak stress (marginal P90),MILP,BRONX,Night,260.0,26,0.0
+Peak stress (marginal P90),MILP,BROOKLYN,Evening,519.0,51,9.0
+Peak stress (marginal P90),MILP,BROOKLYN,Morning,551.0,19,361.0
+Peak stress (marginal P90),MILP,BROOKLYN,Night,306.0,3,276.0
+Peak stress (marginal P90),MILP,MANHATTAN,Evening,466.0,46,6.0
+Peak stress (marginal P90),MILP,MANHATTAN,Morning,497.0,49,7.0
+Peak stress (marginal P90),MILP,MANHATTAN,Night,272.0,3,242.0
+Peak stress (marginal P90),MILP,QUEENS,Evening,394.0,17,224.0
+Peak stress (marginal P90),MILP,QUEENS,Morning,410.0,41,0.0
+Peak stress (marginal P90),MILP,QUEENS,Night,237.0,5,187.0
+Peak stress (marginal P90),MILP,STATEN ISLAND,Evening,85.0,3,55.0
+Peak stress (marginal P90),MILP,STATEN ISLAND,Morning,96.0,3,66.0
+Peak stress (marginal P90),MILP,STATEN ISLAND,Night,47.0,3,17.0

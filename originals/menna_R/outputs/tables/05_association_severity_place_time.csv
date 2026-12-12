@@ -1,0 +1,5 @@
+pair,p_value,cramers_v
+severity vs borough,0,0.018628425065147
+severity vs shift,0,0.0498090099113287
+severity vs dow,0,0.010665618382874
+borough vs shift,1.24815598909177e-85,0.00804277668196163

@@ -1,0 +1,352 @@
+{
+  "shift_start": "2025-12-31T08:00:00",
+  "history_cutoff": "2025-12-31T00:00:00",
+  "engine": "Original R-trained Keras weights / NumPy inference",
+  "incident": {
+    "model": "LightGBM",
+    "score": 0.3131940694865938,
+    "threshold": 0.5,
+    "delayed": false,
+    "scope": "Uncalibrated research score, not medical guidance",
+    "contributions": [
+      {
+        "feature": "num__severity",
+        "raw_margin": -1.024540177066813
+      },
+      {
+        "feature": "cat__borough_BRONX",
+        "raw_margin": 0.32955287220460827
+      },
+      {
+        "feature": "num__month",
+        "raw_margin": 0.1766891305449986
+      },
+      {
+        "feature": "num__dow",
+        "raw_margin": 0.08491569438735151
+      },
+      {
+        "feature": "cat__borough_BROOKLYN",
+        "raw_margin": 0.06585365441300747
+      },
+      {
+        "feature": "num__hour",
+        "raw_margin": -0.061494427835162686
+      }
+    ],
+    "base_margin": -0.31466717184042264,
+    "total_margin": -0.7852287352699661
+  },
+  "forecast": [
+    {
+      "borough": "BRONX",
+      "shift": "Morning",
+      "forecast_calls": 443.014098785648,
+      "reference_capacity": 483,
+      "p_over_capacity": 0.11655131374216057
+    },
+    {
+      "borough": "BROOKLYN",
+      "shift": "Morning",
+      "forecast_calls": 496.1601578711677,
+      "reference_capacity": 558,
+      "p_over_capacity": 0.058561070967294515
+    },
+    {
+      "borough": "MANHATTAN",
+      "shift": "Morning",
+      "forecast_calls": 430.5448610220544,
+      "reference_capacity": 490,
+      "p_over_capacity": 0.04863265627160698
+    },
+    {
+      "borough": "QUEENS",
+      "shift": "Morning",
+      "forecast_calls": 369.4026646307632,
+      "reference_capacity": 416,
+      "p_over_capacity": 0.06107729124756096
+    },
+    {
+      "borough": "STATEN ISLAND",
+      "shift": "Morning",
+      "forecast_calls": 84.52324150351873,
+      "reference_capacity": 92,
+      "p_over_capacity": 0.2344820815818881
+    }
+  ],
+  "methods": [
+    {
+      "method": "Equal",
+      "used": 120,
+      "demand": 1823.645023813152,
+      "shortage": 779.1217823096333,
+      "weighted_shortage": 1135.7022523944154,
+      "objective": 1136.9022523944154,
+      "coverage": 57.2766754419932,
+      "utilization": 87.04360345862655,
+      "minimum_borough_coverage": 48.37147767562547,
+      "allocation": [
+        {
+          "borough": "BRONX",
+          "shift": "Morning",
+          "units": 24,
+          "demand": 443.014098785648,
+          "shortage": 203.014098785648,
+          "historical_weight": 1.5211026846043687
+        },
+        {
+          "borough": "BROOKLYN",
+          "shift": "Morning",
+          "units": 24,
+          "demand": 496.1601578711677,
+          "shortage": 256.1601578711677,
+          "historical_weight": 1.4117086557152114
+        },
+        {
+          "borough": "MANHATTAN",
+          "shift": "Morning",
+          "units": 24,
+          "demand": 430.5448610220544,
+          "shortage": 190.54486102205442,
+          "historical_weight": 1.4728581002433776
+        },
+        {
+          "borough": "QUEENS",
+          "shift": "Morning",
+          "units": 24,
+          "demand": 369.4026646307632,
+          "shortage": 129.40266463076318,
+          "historical_weight": 1.426770523726555
+        },
+        {
+          "borough": "STATEN ISLAND",
+          "shift": "Morning",
+          "units": 24,
+          "demand": 84.52324150351873,
+          "shortage": 0.0,
+          "historical_weight": 1.2957301538775094
+        }
+      ]
+    },
+    {
+      "method": "Proportional",
+      "used": 120,
+      "demand": 1823.645023813152,
+      "shortage": 623.6450238131521,
+      "weighted_shortage": 905.4545186270225,
+      "objective": 906.6545186270225,
+      "coverage": 65.80227973812902,
+      "utilization": 100.0,
+      "minimum_borough_coverage": 64.96975332863185,
+      "allocation": [
+        {
+          "borough": "BRONX",
+          "shift": "Morning",
+          "units": 29,
+          "demand": 443.014098785648,
+          "shortage": 153.014098785648,
+          "historical_weight": 1.5211026846043687
+        },
+        {
+          "borough": "BROOKLYN",
+          "shift": "Morning",
+          "units": 33,
+          "demand": 496.1601578711677,
+          "shortage": 166.1601578711677,
+          "historical_weight": 1.4117086557152114
+        },
+        {
+          "borough": "MANHATTAN",
+          "shift": "Morning",
+          "units": 28,
+          "demand": 430.5448610220544,
+          "shortage": 150.54486102205442,
+          "historical_weight": 1.4728581002433776
+        },
+        {
+          "borough": "QUEENS",
+          "shift": "Morning",
+          "units": 24,
+          "demand": 369.4026646307632,
+          "shortage": 129.40266463076318,
+          "historical_weight": 1.426770523726555
+        },
+        {
+          "borough": "STATEN ISLAND",
+          "shift": "Morning",
+          "units": 6,
+          "demand": 84.52324150351873,
+          "shortage": 24.523241503518733,
+          "historical_weight": 1.2957301538775094
+        }
+      ]
+    },
+    {
+      "method": "Greedy",
+      "used": 120,
+      "demand": 1823.645023813152,
+      "shortage": 623.6450238131521,
+      "weighted_shortage": 875.9417865189527,
+      "objective": 877.1417865189527,
+      "coverage": 65.80227973812902,
+      "utilization": 100.0,
+      "minimum_borough_coverage": 6.046434709453184,
+      "allocation": [
+        {
+          "borough": "BRONX",
+          "shift": "Morning",
+          "units": 44,
+          "demand": 443.014098785648,
+          "shortage": 3.0140987856480024,
+          "historical_weight": 1.5211026846043687
+        },
+        {
+          "borough": "BROOKLYN",
+          "shift": "Morning",
+          "units": 3,
+          "demand": 496.1601578711677,
+          "shortage": 466.1601578711677,
+          "historical_weight": 1.4117086557152114
+        },
+        {
+          "borough": "MANHATTAN",
+          "shift": "Morning",
+          "units": 43,
+          "demand": 430.5448610220544,
+          "shortage": 0.5448610220544197,
+          "historical_weight": 1.4728581002433776
+        },
+        {
+          "borough": "QUEENS",
+          "shift": "Morning",
+          "units": 27,
+          "demand": 369.4026646307632,
+          "shortage": 99.40266463076318,
+          "historical_weight": 1.426770523726555
+        },
+        {
+          "borough": "STATEN ISLAND",
+          "shift": "Morning",
+          "units": 3,
+          "demand": 84.52324150351873,
+          "shortage": 54.52324150351873,
+          "historical_weight": 1.2957301538775094
+        }
+      ]
+    },
+    {
+      "method": "Standard MILP",
+      "used": 120,
+      "demand": 1823.645023813152,
+      "shortage": 623.6450238131521,
+      "weighted_shortage": 898.4345017639166,
+      "objective": 899.6345017639167,
+      "coverage": 65.80227973812902,
+      "utilization": 100.0,
+      "minimum_borough_coverage": 9.290553347924185,
+      "allocation": [
+        {
+          "borough": "BRONX",
+          "shift": "Morning",
+          "units": 44,
+          "demand": 443.014098785648,
+          "shortage": 3.0140987856480024,
+          "historical_weight": 1.5211026846043687
+        },
+        {
+          "borough": "BROOKLYN",
+          "shift": "Morning",
+          "units": 33,
+          "demand": 496.1601578711677,
+          "shortage": 166.1601578711677,
+          "historical_weight": 1.4117086557152114
+        },
+        {
+          "borough": "MANHATTAN",
+          "shift": "Morning",
+          "units": 4,
+          "demand": 430.5448610220544,
+          "shortage": 390.5448610220544,
+          "historical_weight": 1.4728581002433776
+        },
+        {
+          "borough": "QUEENS",
+          "shift": "Morning",
+          "units": 36,
+          "demand": 369.4026646307632,
+          "shortage": 9.402664630763184,
+          "historical_weight": 1.426770523726555
+        },
+        {
+          "borough": "STATEN ISLAND",
+          "shift": "Morning",
+          "units": 3,
+          "demand": 84.52324150351873,
+          "shortage": 54.52324150351873,
+          "historical_weight": 1.2957301538775094
+        }
+      ]
+    },
+    {
+      "method": "MILP",
+      "used": 120,
+      "demand": 1823.645023813152,
+      "shortage": 623.6450238131521,
+      "weighted_shortage": 875.9417865189527,
+      "objective": 877.1417865189527,
+      "coverage": 65.80227973812902,
+      "utilization": 100.0,
+      "minimum_borough_coverage": 6.046434709453184,
+      "allocation": [
+        {
+          "borough": "BRONX",
+          "shift": "Morning",
+          "units": 44,
+          "demand": 443.014098785648,
+          "shortage": 3.0140987856480024,
+          "historical_weight": 1.5211026846043687
+        },
+        {
+          "borough": "BROOKLYN",
+          "shift": "Morning",
+          "units": 3,
+          "demand": 496.1601578711677,
+          "shortage": 466.1601578711677,
+          "historical_weight": 1.4117086557152114
+        },
+        {
+          "borough": "MANHATTAN",
+          "shift": "Morning",
+          "units": 43,
+          "demand": 430.5448610220544,
+          "shortage": 0.5448610220544197,
+          "historical_weight": 1.4728581002433776
+        },
+        {
+          "borough": "QUEENS",
+          "shift": "Morning",
+          "units": 27,
+          "demand": 369.4026646307632,
+          "shortage": 99.40266463076318,
+          "historical_weight": 1.426770523726555
+        },
+        {
+          "borough": "STATEN ISLAND",
+          "shift": "Morning",
+          "units": 3,
+          "demand": 84.52324150351873,
+          "shortage": 54.52324150351873,
+          "historical_weight": 1.2957301538775094
+        }
+      ]
+    }
+  ],
+  "scope": "Historical rolling next-shift replay; no target actuals used. Incident score separate from historical OR weights. Risk uses unmodified forecast and assumed reference capacity; surge applies to OR demand only.",
+  "constraints": {
+    "budget": 120,
+    "capacity": 10,
+    "cell_min": 3,
+    "cell_max": 60,
+    "shift_max": 160
+  }
+}

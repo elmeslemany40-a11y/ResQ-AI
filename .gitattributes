@@ -1,0 +1,11 @@
+*.pdf binary
+*.pptx binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.joblib binary
+*.h5 binary
+*.rds binary
+*.zip binary

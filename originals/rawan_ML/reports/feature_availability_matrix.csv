@@ -1,0 +1,32 @@
+Feature,Scenario A (at initial call),Scenario B (after dispatch assignment),Notes
+INCIDENT_ID,Available,Available,Identifier; not a predictor
+INCIDENT_DATETIME,Available,Available,Incident occurrence time
+INITIAL_CALL_TYPE,Available,Available,Initial dispatch classification
+INITIAL_SEVERITY_LEVEL_CODE,Available,Available,Initial severity
+FINAL_CALL_TYPE,After,After,May change during incident
+FINAL_SEVERITY_LEVEL_CODE,After,After,May change during incident
+FIRST_ASSIGNMENT_DATETIME,Unavailable,Available,Dispatch assignment time
+VALID_DISPATCH_RSPNS_TIME_INDC,Unavailable,Available,Validity of dispatch response
+DISPATCH_RESPONSE_SECONDS_QY,Unavailable,Available,Dispatch processing time
+FIRST_ACTIVATION_DATETIME,Unavailable,Available,Unit activation time
+FIRST_ON_SCENE_DATETIME,Unavailable,Unavailable,Outcome (post-response)
+VALID_INCIDENT_RSPNS_TIME_INDC,Unavailable,Unavailable,Target validity (post-hoc)
+INCIDENT_RESPONSE_SECONDS_QY,Unavailable,Unavailable,TARGET SOURCE - excluded
+INCIDENT_TRAVEL_TM_SECONDS_QY,Unavailable,Unavailable,Post-response component
+FIRST_TO_HOSP_DATETIME,Unavailable,Unavailable,Post-response
+FIRST_HOSP_ARRIVAL_DATETIME,Unavailable,Unavailable,Post-response
+INCIDENT_CLOSE_DATETIME,Unavailable,Unavailable,Post-response
+HELD_INDICATOR,Uncertain,Uncertain,May be set during processing
+INCIDENT_DISPOSITION_CODE,Unavailable,Unavailable,Outcome
+BOROUGH,Available,Available,Location
+INCIDENT_DISPATCH_AREA,Available,Available,Location
+ZIPCODE,Available,Available,Location
+POLICEPRECINCT,Available,Available,Location
+CITYCOUNCILDISTRICT,Available,Available,Location
+COMMUNITYDISTRICT,Available,Available,Location
+COMMUNITYSCHOOLDISTRICT,Available,Available,Location
+CONGRESSIONALDISTRICT,Available,Available,Location
+REOPEN_INDICATOR,Unavailable,Unavailable,Post-incident
+SPECIAL_EVENT_INDICATOR,Available,Available,Pre-known context
+STANDBY_INDICATOR,Uncertain,Uncertain,May be set at dispatch
+TRANSFER_INDICATOR,Uncertain,Uncertain,May be set during incident

@@ -1,0 +1,22 @@
+# Local environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+# Never commit raw records or secrets
+**/data/raw/
+**/data/cleaned/
+*.pem
+*.key
+# The native Packet Tracer file contains lab credentials.
+# Keep locally; share privately with instructors, or rotate credentials before including it.
+*.pkt

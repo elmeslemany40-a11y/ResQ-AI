@@ -1,0 +1,7 @@
+# ResQ AI V6.1 — Interface QA patch
+- Corrected RTL neural and optimization hero layout with flow-based responsive columns; SVG coordinate systems remain LTR. Added wrapping, min-width and small-screen layout safeguards.
+- Added Arabic captions and training replay label; some technical text remains English.
+- Historical Average and KNN no longer show an unrelated neural architecture or neural epoch history. Training replay keeps a stable loss-axis scale. Single-series charts no longer show an empty second legend.
+- Browser smoke test: 11 views x 2 languages x 2 themes at 1366px (44 renders), all displayed a heading without exceptions. Neural banner measured at 1366 and 390px in Arabic/light mode: no bounding-box overlap and no horizontal document overflow. KNN view checked: no neural diagram/replay. No pageerror events during the shorter run. A longer all-width automated test did not complete; not a full visual or interaction certification. Windows live frontend-to-backend and Packet Tracer simulation must still be tested by team. No retraining or changes to experimental data/metrics/optimization code.
+- The original uploaded Packet Tracer file remains unchanged; review in frontend/network/FIXES.md.
+- OR handouts recovered: Project Description.pdf and Project Deliverables and Evaluation.pdf. The 01_OR_Project_Proposal.docx in docs/OR_Submission is the first separate submission draft. Remaining deliverables to package and finalize sequentially.

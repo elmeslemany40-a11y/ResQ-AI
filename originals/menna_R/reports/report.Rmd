@@ -1,0 +1,200 @@
+---
+title: "Emergency Demand Forecasting & Probabilistic Risk Analysis"
+subtitle: "ResQ AI — Data Science Practice"
+author: "Menna"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    number_sections: true
+    self_contained: true
+---
+
+```{r setup, include=FALSE}
+Sys.setlocale("LC_TIME", "C")   # English day and month names
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+library(data.table)
+source("R/common/labels.R", encoding = "UTF-8")
+source("R/common/insights.R", encoding = "UTF-8")
+
+tab <- function(name, folder = "outputs/tables", n = Inf) {
+  x <- head(fread(file.path(folder, paste0(name, ".csv"))), n)
+  for (col in intersect(names(x), c("variable", "pair", "split", "column")))
+    x[, (col) := label_values(get(col))]
+  for (col in intersect(names(x), PERCENT_COLUMNS))
+    x[, (col) := sprintf("%.1f%%", 100 * get(col))]
+  if ("p_value" %in% names(x)) x[, p_value := format(signif(p_value, 3))]
+  setnames(x, unname(label_columns(names(x))))
+  knitr::kable(x, digits = 3, format.args = list(big.mark = ","))
+}
+fig <- function(...) {
+  files <- file.path("outputs/figures", paste0(c(...), ".png"))
+  knitr::include_graphics(files[file.exists(files)])
+}
+```
+
+<style>
+h1, h2 { color: #0E3655; }
+h1 { border-bottom: 3px solid #FE7522; padding-bottom: 6px; }
+table { margin: auto; font-size: 13px; }
+</style>
+
+# Summary
+
+This report forecasts emergency call demand per area for the next shift, estimates the
+probability that demand exceeds capacity, and provides the inputs for the resource
+allocation model.
+
+```{r, results="asis"}
+items <- build_insights(".")
+cat(sprintf("- **%s:** %s", names(items), unlist(items)), sep = "\n")
+```
+
+# Data preparation
+
+Source: NYC EMS Incident Dispatch Data (FDNY). Calls with an invalid response time are kept
+for demand counting and excluded only from response-time analysis.
+
+```{r}
+tab("01_audit_columns")
+tab("02_cleaning_log")
+tab("03_split_summary")
+```
+
+# Exploratory analysis
+
+```{r}
+tab("04_borough_summary")
+tab("04_mean_daily_by_borough")
+tab("04_busiest_days")
+tab("04_busiest_hours", n = 8)
+```
+
+```{r, out.width="100%"}
+fig("01_calls_by_borough", "02_calls_by_hour", "03_heatmap_day_hour", "04_daily_trend",
+    "05_calls_by_month", "06_delay_by_severity")
+```
+
+# Probability and statistics
+
+## Descriptive statistics
+
+```{r}
+tab("05_descriptive_stats")
+```
+
+## Conditional probability and Bayes theorem
+
+```{r}
+tab("05_p_delay_given")
+tab("05_p_high_severity_given_borough_shift")
+tab("05_bayes_borough_given_delayed")
+```
+
+## Poisson goodness of fit
+
+Each area-shift group is tested on the training period with a chi-square test and the
+dispersion index. AIC compares Poisson with Negative Binomial.
+
+```{r}
+tab("05_poisson_fit")
+```
+
+```{r, out.width="100%"}
+fig("07_poisson_fit")
+```
+
+## Over-capacity probability
+
+Capacity is a **simulation assumption**: a factor of the mean training demand, because the
+dataset does not report ambulance availability.
+
+```{r}
+tab("05_capacity_assumption")
+tab("05_over_capacity_historical")
+tab("05_capacity_sensitivity")
+```
+
+## Correlation and association
+
+Spearman correlation is used for ordinal variables and Cramer's V for categorical ones.
+With very large samples, effect size is more informative than the p-value.
+
+```{r}
+tab("05_correlation_pearson")
+tab("05_correlation_spearman")
+tab("05_association_with_delay")
+tab("05_association_severity_place_time")
+```
+
+```{r, out.width="90%"}
+fig("08_correlation_heatmap")
+```
+
+# K-Means clustering
+
+Area, weekday and hour slots are standardised and clustered. K is selected with the elbow
+and silhouette methods. Level 1 has the lowest demand.
+
+```{r}
+tab("06_kmeans_k_selection")
+tab("06_kmeans_profiles")
+```
+
+```{r, out.width="100%"}
+fig("09_kmeans_choose_k", "10_kmeans_clusters", "11_kmeans_pressure_map")
+```
+
+# Demand forecasting
+
+Three shifts per day (00–08, 08–16, 16–24) with a chronological train, validation and test
+split. Models: historical average, KNN regression, multilayer perceptron, and LSTM
+(Input, LSTM, Dropout, Dense, Output). The model is selected on validation.
+
+```{r}
+tab("07_knn_regression_k")
+tab("07_metrics_overall")
+tab("07_metrics_by_borough")
+tab("07_metrics_by_shift")
+```
+
+```{r, out.width="100%"}
+fig("12_loss_curves", "13_model_comparison", "14_actual_vs_predicted",
+    "15_scatter_actual_predicted", "16_residuals")
+```
+
+# KNN classification
+
+Target: whether a shift exceeds capacity. Majority voting is compared with a tuned alarm
+threshold and a naive baseline.
+
+```{r}
+if (file.exists("outputs/tables/07_knn_classification_test.csv"))
+  tab("07_knn_classification_test")
+```
+
+```{r, out.width="80%"}
+fig("17_knn_choose_k", "19_knn_confusion_matrix")
+```
+
+# Next-shift forecast and risk
+
+Demand follows a Negative Binomial (or Poisson) distribution around the forecast, with
+dispersion estimated from validation residuals. Risk levels: High at 50% or more, Medium
+at 20% or more, otherwise Low.
+
+```{r}
+tab("08_risk_calibration")
+tab("next_shift_forecast", "outputs/team")
+```
+
+```{r, out.width="90%"}
+fig("18_next_shift_risk")
+```
+
+# Limitations
+
+- Capacity values are simulated.
+- Weather, public holidays and major events are not model inputs.
+- The 10-minute delay threshold is an experimental choice, not a clinical standard.
+- This is an academic prototype, not a real-time operational system.

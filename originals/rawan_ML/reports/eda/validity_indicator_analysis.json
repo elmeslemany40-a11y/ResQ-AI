@@ -1,0 +1,31 @@
+{
+  "total_rows": 3242720,
+  "incident_indicator_values": {
+    "Y": 3052780,
+    "N": 189939,
+    "Y(\"382\"": 1
+  },
+  "dispatch_indicator_values": {
+    "Y": 3179624,
+    "N": 63096
+  },
+  "incident_indicator_vs_value": {
+    "Y": {
+      "has": 3052780
+    },
+    "N": {
+      "empty": 189939
+    },
+    "Y(\"382\"": {
+      "has": 1
+    }
+  },
+  "dispatch_indicator_vs_value": {
+    "Y": {
+      "has": 3179624
+    },
+    "N": {
+      "has": 63096
+    }
+  }
+}

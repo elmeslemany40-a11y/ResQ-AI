@@ -1,0 +1,159 @@
+{
+  "canonical": {
+    "raw_rows": 3242720,
+    "bad_timestamp": 0,
+    "outside_period": 0,
+    "invalid_borough": 14,
+    "missing_or_duplicate_id": 0,
+    "demand_rows": 3242706,
+    "valid_response": 3019124,
+    "delayed": 1367489,
+    "selected_column_hash_sum": "17602102069754835195",
+    "selected_column_hash_square_sum": "6392887830524842617",
+    "missing": {
+      "INCIDENT_ID": 0,
+      "INCIDENT_DATETIME": 0,
+      "INITIAL_CALL_TYPE": 0,
+      "INITIAL_SEVERITY_LEVEL_CODE": 0,
+      "VALID_DISPATCH_RSPNS_TIME_INDC": 0,
+      "DISPATCH_RESPONSE_SECONDS_QY": 0,
+      "VALID_INCIDENT_RSPNS_TIME_INDC": 0,
+      "INCIDENT_RESPONSE_SECONDS_QY": 189939,
+      "BOROUGH": 0
+    },
+    "zero_demand_cells": 0,
+    "train_end": "2025-05-25",
+    "valid_end": "2025-09-12",
+    "date_start": "2024-01-01",
+    "date_end": "2025-12-31",
+    "top_call_types": [
+      [
+        "INJURY",
+        390218
+      ],
+      [
+        "SICK",
+        349957
+      ],
+      [
+        "UNKNOW",
+        318118
+      ],
+      [
+        "CARDBR",
+        219852
+      ],
+      [
+        "UNC",
+        201561
+      ],
+      [
+        "DRUG",
+        169944
+      ],
+      [
+        "CARD",
+        167453
+      ],
+      [
+        "EDP",
+        143342
+      ],
+      [
+        "ABDPN",
+        140324
+      ],
+      [
+        "DIFFBR",
+        135213
+      ],
+      [
+        "EDPC",
+        133417
+      ],
+      [
+        "INJMAJ",
+        114267
+      ]
+    ]
+  },
+  "second_copy": {
+    "raw_rows": 3242720,
+    "bad_timestamp": 0,
+    "outside_period": 0,
+    "invalid_borough": 17,
+    "missing_or_duplicate_id": 0,
+    "demand_rows": 3242703,
+    "valid_response": 3019121,
+    "delayed": 1367488,
+    "selected_column_hash_sum": "7697302611754754515",
+    "selected_column_hash_square_sum": "9988887402561695097",
+    "missing": {
+      "INCIDENT_ID": 0,
+      "INCIDENT_DATETIME": 0,
+      "INITIAL_CALL_TYPE": 0,
+      "INITIAL_SEVERITY_LEVEL_CODE": 0,
+      "VALID_DISPATCH_RSPNS_TIME_INDC": 0,
+      "DISPATCH_RESPONSE_SECONDS_QY": 0,
+      "VALID_INCIDENT_RSPNS_TIME_INDC": 0,
+      "INCIDENT_RESPONSE_SECONDS_QY": 189939,
+      "BOROUGH": 0
+    },
+    "zero_demand_cells": 0,
+    "train_end": "2025-05-25",
+    "valid_end": "2025-09-12",
+    "date_start": "2024-01-01",
+    "date_end": "2025-12-31",
+    "top_call_types": [
+      [
+        "INJURY",
+        390218
+      ],
+      [
+        "SICK",
+        349957
+      ],
+      [
+        "UNKNOW",
+        318118
+      ],
+      [
+        "CARDBR",
+        219852
+      ],
+      [
+        "UNC",
+        201561
+      ],
+      [
+        "DRUG",
+        169944
+      ],
+      [
+        "CARD",
+        167453
+      ],
+      [
+        "EDP",
+        143341
+      ],
+      [
+        "ABDPN",
+        140324
+      ],
+      [
+        "DIFFBR",
+        135213
+      ],
+      [
+        "EDPC",
+        133417
+      ],
+      [
+        "INJMAJ",
+        114267
+      ]
+    ]
+  },
+  "selected_columns_multiset_match": false
+}

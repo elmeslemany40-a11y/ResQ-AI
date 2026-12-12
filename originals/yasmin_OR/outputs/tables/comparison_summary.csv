@@ -1,0 +1,7 @@
+Scenario,Method,Valid,Time_ms,Total_Ambulances,Total_Demand,Total_Uncovered,High_Risk_Uncovered,Weighted_Uncovered,Objective_Z,Coverage_%,Utilization_%
+Normal Day (Avg Demand),1. Equal Allocation (Baseline),True,1.21,360,4176.17,1216.37,659.81,1781.75,1785.35,70.87,82.22
+Normal Day (Avg Demand),2. Demand-Proportional Heuristic,True,2.76,360,4176.17,576.17,249.81,830.57,834.17,86.2,100.0
+Normal Day (Avg Demand),3. MILP Optimized (OR-Tools SCIP),True,32.29,360,4176.17,576.3,29.81,780.9,784.5,86.2,100.0
+Peak Day (P90 Surge),1. Equal Allocation (Baseline),True,1.29,360,4702.0,1619.0,868.0,2367.24,2370.84,65.57,85.64
+Peak Day (P90 Surge),2. Demand-Proportional Heuristic,True,4.0,360,4702.0,1102.0,488.0,1590.17,1593.77,76.56,100.0
+Peak Day (P90 Surge),3. MILP Optimized (OR-Tools SCIP),True,9.49,360,4702.0,1102.0,18.0,1511.03,1514.63,76.56,100.0
